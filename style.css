@@ -23,7 +23,7 @@ header{position:sticky;top:0;background:#fff;z-index:999;box-shadow:0 2px 8px rg
 .logoRow h2{font-size:20px;line-height:1;color:#009EDB}
 .tagline h1{font-size:26px;line-height:1.2;font-weight:800}
 /* NAV - ONE LINE - FIXED - SIDEWAYS SCROLL ON PHONE */
-nav{border-top:1px solid #eee;border-bottom:1px solid #eee;background:#fff;display:flex;flex-direction:row;flex-wrap:nowrap;justify-content:flex-start;gap:0;padding:0 10px;overflow-x:auto;white-space:nowrap;position:sticky;top:0;z-index:1000;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+nav{border-top:1px solid #eee;border-bottom:1px solid #eee;background:#fff;display:flex;flex-direction:row;flex-wrap:nowrap;justify-content:center;gap:0;padding:0 10px;overflow-x:auto;white-space:nowrap;position:sticky;top:0;z-index:1000;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
 nav a{text-decoration:none;color:#222;font-weight:bold;font-size:14px;padding:14px 14px;flex-shrink:0;white-space:nowrap;border-bottom:3px solid transparent}
 nav a:hover{color:#009EDB;border-bottom:3px solid #009EDB}
 .hero{max-width:1150px;margin:20px auto;display:flex;gap:20px;padding:0 20px;align-items:center}
