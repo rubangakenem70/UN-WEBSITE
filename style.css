@@ -21,11 +21,9 @@ header{position:sticky;top:0;background:#fff;z-index:99;box-shadow:0 2px 8px rgb
 .logoIcon{font-size:50px}
 .logoRow h2{font-size:20px;line-height:1;color:#009EDB}
 .tagline h1{font-size:26px;line-height:1.2;font-weight:800}
-/* NAV - LEFT SIDE, ONE UNDER EACH */
-/* PC - WIDE - ONE ROW */
-nav{border-top:1px solid #eee;display:flex;justify-content:center;gap:25px;padding:12px;flex-wrap:wrap}
-nav a{text-decoration:none;color:#222;font-weight:bold;font-size:14px}
-nav a:hover{color:#009EDB}
+/* NAV - ALWAYS ONE COLUMN, LEFT SIDE, ONE UNDER EACH */
+nav{border-top:1px solid #eee;display:flex;flex-direction:column;align-items:flex-start;gap:0;padding:12px 20px}
+nav a{text-decoration:none;color:#222;font-weight:bold;font-size:16px;padding:10px 0;width:100%;border-bottom:1px solid #eee}
 nav a:hover{color:#009EDB}
 .hero{max-width:1150px;margin:20px auto;display:flex;gap:20px;padding:0 20px;align-items:center}
 .hero img{width:55%;height:340px;object-fit:cover;border-radius:8px}
@@ -110,9 +108,6 @@ footer{background:#fff;border-top:1px solid #ddd;padding:30px 20px}
 .applyBox p{color:green;font-weight:bold}
 .applyBig{background:#009EDB;color:#fff;border:none;padding:13px 22px;border-radius:25px;font-weight:bold;cursor:pointer;margin:10px 0}
 @media(max-width:800px){
-    /* PHONE - NARROW - ONE UNDER EACH / LINE ROW */
-nav{flex-direction:column;align-items:flex-start;gap:0;padding:12px 20px;justify-content:flex-start}
-nav a{font-size:16px;padding:10px 0;width:100%;border-bottom:1px solid #eee}
 #langPage{flex-direction:column}.langLeft{padding:30px 20px}.langLeft h1{font-size:32px}.langRight img{min-height:300px}
 .hero{flex-direction:column}.hero img{width:100%;height:220px}
 .newsGrid,.whatGrid,.structGrid,.watchGrid{grid-template-columns:1fr 1fr}.picGrid{grid-template-columns:1fr}.footGrid{grid-template-columns:1fr 1fr}.tagline h1{font-size:20px}
