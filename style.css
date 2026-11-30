@@ -15,16 +15,17 @@ body{background:#fff;color:#222}
 .langCaption{position:absolute;bottom:20px;left:20px;background:rgba(0,0,0,.6);color:#fff;padding:10px 14px;border-radius:6px}
 .topbar{background:#009EDB;color:#fff;display:flex;justify-content:space-between;padding:8px 20px;font-size:13px;flex-wrap:wrap}
 .topbar a{color:#fff;text-decoration:none;margin:0 4px}
-header{position:sticky;top:0;background:#fff;z-index:99;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+/* HEADER FIXED ON TOP */
+header{position:sticky;top:0;background:#fff;z-index:999;box-shadow:0 2px 8px rgba(0,0,0,.1)}
 .headerMain{max-width:1150px;margin:auto;display:flex;gap:40px;align-items:center;padding:15px 20px;flex-wrap:wrap}
 .logoRow{display:flex;gap:10px;align-items:center}
 .logoIcon{font-size:50px}
 .logoRow h2{font-size:20px;line-height:1;color:#009EDB}
 .tagline h1{font-size:26px;line-height:1.2;font-weight:800}
-/* NAV - ALWAYS ONE COLUMN, LEFT SIDE, ONE UNDER EACH */
-nav{border-top:1px solid #eee;display:flex;flex-direction:column;align-items:flex-start;gap:0;padding:12px 20px}
-nav a{text-decoration:none;color:#222;font-weight:bold;font-size:16px;padding:10px 0;width:100%;border-bottom:1px solid #eee}
-nav a:hover{color:#009EDB}
+/* NAV - ONE LINE - FIXED - SIDEWAYS SCROLL ON PHONE */
+nav{border-top:1px solid #eee;border-bottom:1px solid #eee;background:#fff;display:flex;flex-direction:row;flex-wrap:nowrap;justify-content:flex-start;gap:0;padding:0 10px;overflow-x:auto;white-space:nowrap;position:sticky;top:0;z-index:1000;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+nav a{text-decoration:none;color:#222;font-weight:bold;font-size:14px;padding:14px 14px;flex-shrink:0;white-space:nowrap;border-bottom:3px solid transparent}
+nav a:hover{color:#009EDB;border-bottom:3px solid #009EDB}
 .hero{max-width:1150px;margin:20px auto;display:flex;gap:20px;padding:0 20px;align-items:center}
 .hero img{width:55%;height:340px;object-fit:cover;border-radius:8px}
 .heroText{flex:1}
